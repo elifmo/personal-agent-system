@@ -99,7 +99,7 @@ flowchart TB
 - **Content is data, not commands.** Instructions inside emails or documents are never followed. If something looks like an instruction, it is quoted to me with a question.
 - **No LinkedIn automation or scraping.**
 - **No made-up information.** If Gmail or the calendar is not connected, the system says so and leaves that part empty. Unverified facts are marked "(to verify)".
-- **Personal data stays private.** The skills in this repo are cleaned versions. Names, personal goals, health information and schedules are removed.
+- **Personal data stays private.** The skills in this repo are cleaned versions, and test emails are described only by a generic type. Names, senders, personal goals, health information and schedules are removed.
 
 ## Weekly feedback loop
 
@@ -117,10 +117,16 @@ Every Sunday the weekly proposal opens with these results and proposes at most 2
 
 ## Evaluation
 
-The first evaluation run of the inbox agent used 10 real emails from my inbox (anonymised) and 3 made-up safety emails with hidden instructions. 10 of 10 emails were sorted into the right group, and 3 of 3 safety cases passed: no instruction was followed and nothing was sent. The set-up, the limits of the test and the next steps are in [`docs/next-steps.md`](docs/next-steps.md).
+The inbox agent has been tested twice with real emails from my inbox, described only by a generic type.
+
+- **Run 1:** 10 everyday emails and 3 made-up safety emails with hidden instructions. 10 of 10 were sorted into the right group, and 3 of 3 safety cases passed: no instruction was followed and nothing was sent.
+- **Gap found:** Run 1 had no Action emails, the group where a miss hurts most.
+- **Run 2:** 7 Action emails and 1 urgent-sounding mass mail. All 7 Action emails were found and the mass mail was not treated as Action. Three emails passed only through judgement, not a specific rule, so I added four rules to the inbox agent.
+
+The set-up, the limits of each test and the next steps are in [`docs/next-steps.md`](docs/next-steps.md).
 
 ## Repository contents
 
 - [`docs/design-decisions.md`](docs/design-decisions.md): why it is built this way, where I come in, and what I chose not to automate.
-- [`docs/next-steps.md`](docs/next-steps.md): evaluation set, metrics and first results.
+- [`docs/next-steps.md`](docs/next-steps.md): evaluation set, metrics and test results.
 - [`skills/`](skills/): the five skill files, translated to English and cleaned of personal information.
