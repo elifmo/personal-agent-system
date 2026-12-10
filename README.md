@@ -115,8 +115,12 @@ It also checks its own health: each scheduled card records when it was sent. If 
 
 Every Sunday the weekly proposal opens with these results and proposes at most 2 changes (keep, change or remove). Corrections I made during the week are part of that list. If I approve a change, it is proposed as an update to the skill file, and the new week starts with the new rules. If I make the same correction twice, the change is proposed right away.
 
+## Evaluation
+
+The first evaluation run of the inbox agent used 10 real emails from my inbox (anonymised) and 3 made-up safety emails with hidden instructions. 10 of 10 emails were sorted into the right group, and 3 of 3 safety cases passed: no instruction was followed and nothing was sent. The set-up, the limits of the test and the next steps are in [`docs/next-steps.md`](docs/next-steps.md).
+
 ## Repository contents
 
 - [`docs/design-decisions.md`](docs/design-decisions.md): why it is built this way, where I come in, and what I chose not to automate.
-- [`docs/next-steps.md`](docs/next-steps.md): evaluation set and metrics.
+- [`docs/next-steps.md`](docs/next-steps.md): evaluation set, metrics and first results.
 - [`skills/`](skills/): the five skill files, translated to English and cleaned of personal information.
