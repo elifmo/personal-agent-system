@@ -4,6 +4,8 @@ A layered agent system I built on Claude to run my own work: one to-do list, a w
 
 It is built only with Claude skills, connectors (Gmail, Google Calendar), shared documents and scheduled tasks. There is no custom code. The design work is in the skill files: roles, rules, guardrails and the feedback loop.
 
+> **Status:** in daily use since early December 2026. The first weekly review, with the three usage measures below, is on 13 December 2026. Results will be added here.
+
 ## The problem
 
 My work was spread over email, calendar, notes and several long-term goals. I spent time every day organising instead of doing, and things slipped. Generic to-do apps did not help, because they wait for me to open them and keep the records myself.
