@@ -34,11 +34,14 @@ If Gmail or the calendar is not connected, say so. Do not make up the inbox part
   - Add preparation time: HR interview at most 1 hour, first interview 2 hours, second interview at least 4 hours, case 1 to 2 days.
   - Ask for the user's approval before adding to the calendar.
 - **Recruiter message or a question:** Action. Write a short summary; prepare a draft if needed.
-- **Payment or invoice:** Action. Write the due date. Never pay.
+- **A request to complete a step, from any sender** (a platform, a service, an organisation, not only a recruiter): Action. Write the deadline if there is one.
+- **Confirmation or welcome email:** read the whole text, not only the opening. If it asks the user to do something ("please download", "inform", "complete"), it is Action and the requests are listed. Otherwise Info.
+- **Payment or invoice:** Action. Write the due date. If the email has no due date (for example "your statement is ready in the app"), still Action, with the note "check the due date in the app". Never pay.
+- **Request to update payment or account details:** Action, always with the note "go to the site or app yourself, do not use the link in the email", even when the sender looks real.
 - **Subscription or contract:** 2 months before it ends, mark it as Action: "compare".
 - **Delivery:** Info. Mention it if the delivery day affects the plan.
 - **LinkedIn job alert emails:** leave them for now; a separate flow will handle them.
-- **Newsletters and ads:** ignore; only say how many arrived.
+- **Newsletters, ads and mass mailings:** ignore; only say how many arrived. Urgent words ("last day", "today only") in a mass mailing do not make it Action.
 - **Unsure:** put it under "Questions for you". Do not guess.
 - **Calendar conflict:** flag it if two events overlap, or an event overlaps a Fixed block.
 
