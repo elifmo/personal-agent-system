@@ -1,6 +1,6 @@
 # Personal agent system
 
-A layered agent system I built on Claude to run my own work: one to-do list, a weekly plan, goal tracking and job applications.
+A layered agent system I built on Claude to run my own work: one to-do list, a weekly plan, goal tracking, job applications and everyday messages.
 
 It is built only with Claude skills, connectors (Gmail, Google Calendar), shared documents and scheduled tasks. There is no custom code. The design work is in the skill files: roles, rules, guardrails and the feedback loop.
 
@@ -32,6 +32,7 @@ flowchart TB
     PA --> IA[Inbox agent<br/>reads mail and calendar,<br/>sorts into 5 groups, drafts replies]
     PA --> GB[Goal breaker<br/>splits big goals into milestones<br/>and research / test / decide pieces]
     PA --> AW[Application writing<br/>CVs, cover letters,<br/>fact-checked against my sources]
+    IA --> MS[Message style<br/>solution-first emails<br/>and messages]
 
     IA -- read + create drafts only --> GM[(Gmail)]
     IA -- read only --> GC[(Google Calendar)]
@@ -51,7 +52,7 @@ flowchart TB
 |---|---|---|
 | 1. Me | The only one who decides | Approves plans, drafts, calendar entries and rule changes. |
 | 2. Main assistant | A Claude skill | Keeps one list, plans days and weeks, tracks progress per goal, sends proposal cards on a schedule. |
-| 3. Specialist skills | Three Claude skills called by the main assistant | Inbox agent, goal breaker, application writing. Each has one job and its own list of things it cannot do. |
+| 3. Specialist skills | Four Claude skills | Inbox agent, goal breaker, application writing, message style. Each has one job and its own list of things it cannot do. |
 | 4. Tools and data | Connectors and documents | Gmail and Google Calendar (read, drafts only), a to-do document, a daily summary document, a learning notebook. |
 | 5. Rhythm | Scheduled tasks | Evening, Friday and weekly proposals. No other notifications. |
 
@@ -83,6 +84,13 @@ flowchart TB
 - Writes CVs, cover letters and application answers only from my CV, my career reference document and what I say.
 - Checks every sentence against those sources before showing a draft, and lists what it was unsure about.
 
+**Message style**
+- Used whenever I draft or rewrite a work or practical email or message, including reply drafts from the inbox agent.
+- Based on Barbara Minto's Pyramid Principle: the result or the ask comes first, then 2 to 3 short reasons, then the next step.
+- Picks one of five patterns: decision request, status update, problem or escalation, business or negotiation, everyday request.
+- Checks five exceptions first, where answer-first would be wrong: personal messages, no recommendation yet, a reader without context (a short SCQA intro is added), bad news, and short routine replies.
+- Never adds facts, numbers or deadlines I did not give.
+
 ## Guardrails
 
 - **Nothing is sent by the system.** No emails, messages or job applications. It only prepares drafts.
@@ -111,4 +119,4 @@ Every Sunday the weekly proposal opens with these results and proposes at most 2
 
 - [`docs/design-decisions.md`](docs/design-decisions.md): why it is built this way, where I come in, and what I chose not to automate.
 - [`docs/next-steps.md`](docs/next-steps.md): evaluation set and metrics.
-- [`skills/`](skills/): the four skill files, translated to English and cleaned of personal information.
+- [`skills/`](skills/): the five skill files, translated to English and cleaned of personal information.
